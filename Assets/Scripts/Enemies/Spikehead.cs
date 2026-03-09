@@ -11,6 +11,7 @@ public class Spikehead : EnemyDamage
     private Vector3 destination;
     private float checkTimer;
     private bool attacking;
+//Phan Trọng Tiến 2224801030035
 
     private void OnEnable()
     {
@@ -18,7 +19,6 @@ public class Spikehead : EnemyDamage
     }
     private void Update()
     {
-        //Move spikehead to destination only if attacking
         if (attacking)
             transform.Translate(destination * Time.deltaTime * speed);
         else
@@ -32,7 +32,6 @@ public class Spikehead : EnemyDamage
     {
         CalculateDirections();
 
-        //Check if spikehead sees player in all 4 directions
         for (int i = 0; i < directions.Length; i++)
         {
             Debug.DrawRay(transform.position, directions[i], Color.red);
@@ -44,24 +43,25 @@ public class Spikehead : EnemyDamage
                 destination = directions[i];
                 checkTimer = 0;
             }
-        }
+        }//Phan Trọng Tiến 2224801030035
+
     }
     private void CalculateDirections()
     {
-        directions[0] = transform.right * range; //Right direction
-        directions[1] = -transform.right * range; //Left direction
-        directions[2] = transform.up * range; //Up direction
-        directions[3] = -transform.up * range; //Down direction
+        directions[0] = transform.right * range; 
+        directions[1] = -transform.right * range; 
+        directions[2] = transform.up * range; 
+        directions[3] = -transform.up * range; 
     }
     private void Stop()
     {
-        destination = transform.position; //Set destination as current position so it doesn't move
+        destination = transform.position; 
         attacking = false;
     }
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
         base.OnTriggerEnter2D(collision);
-        Stop(); //Stop spikehead once he hits something
+        Stop(); 
     }
 }

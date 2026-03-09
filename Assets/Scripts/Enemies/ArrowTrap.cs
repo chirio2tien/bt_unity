@@ -6,7 +6,7 @@ public class ArrowTrap : MonoBehaviour
     [SerializeField] private Transform firePoint;
     [SerializeField] private GameObject[] arrows;
     private float cooldownTimer;
-
+//Phan Trọng Tiến 2224801030035
     private void Attack()
     {
         cooldownTimer = 0;

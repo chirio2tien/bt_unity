@@ -10,7 +10,8 @@ public class EnemyProjectile : EnemyDamage
     {
         lifetime = 0;
         gameObject.SetActive(true);
-    }
+    }//Phan Trọng Tiến 2224801030035
+
     private void Update()
     {
         float movementSpeed = speed * Time.deltaTime;
@@ -23,7 +24,7 @@ public class EnemyProjectile : EnemyDamage
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
-        base.OnTriggerEnter2D(collision); //Execute logic from parent script first
-        gameObject.SetActive(false); //When this hits any object deactivate arrow
+        base.OnTriggerEnter2D(collision);
+        gameObject.SetActive(false); 
     }
 }
