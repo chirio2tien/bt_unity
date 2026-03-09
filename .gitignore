@@ -1,0 +1,45 @@
+# Unity generated
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+
+# Asset meta data should only be ignored when the corresponding asset is ignored
+# (Do not ignore *.meta in Unity projects)
+# *.meta
+
+# JetBrains Rider / IntelliJ / VS / VSCode
+.vscode/
+.idea/
+*.sln
+*.csproj
+*.unityproj
+*.pidb
+*.booproj
+*.svd
+*.user
+*.userprefs
+*.suo
+*.tmp
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Unity crash reports
+sysinfo.txt
+
+# Addressables cache (optional)
+ServerData/
+
+# Gradle / Android (optional)
+.gradle/
+**/gradle-wrapper.jar
+**/gradle-wrapper.properties
+
+# IL2CPP (optional)
+il2cppOutput/

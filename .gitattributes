@@ -1,0 +1,25 @@
+# Use LF by default
+* text=auto eol=lf
+
+# Unity YAML files - make merges nicer
+*.unity  merge=unityyamlmerge eol=lf
+*.prefab merge=unityyamlmerge eol=lf
+*.asset  merge=unityyamlmerge eol=lf
+*.mat    merge=unityyamlmerge eol=lf
+*.anim   merge=unityyamlmerge eol=lf
+*.controller merge=unityyamlmerge eol=lf
+
+# Common binaries
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.tga binary
+*.psd binary
+*.fbx binary
+*.mp3 binary
+*.wav binary
+*.ogg binary
+*.mp4 binary
+*.mov binary
+*.ttf binary
+*.otf binary
